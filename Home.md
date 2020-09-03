@@ -26,4 +26,10 @@ This work is formed a by a collection of scripts, each of which performs a diffe
 
 All the recommenders included here have been tested with a set of users extracted from the archive. The universe of choice was Marvel as it is one of the most prolific universes. At the moment of writting this it contains 439,635 works. For 183,270 of those works I downloaded the metadata and the likes given by registered users. A total of 531,246 registered users had read at least one of the works included in this dataset. This dataset was finally not used in it entirety due to computing capacity, so the analyses detailed here are based on a set of 10,000 users and roughly 121,000 works. Still, the full dataset can be downloaded from [here](https://drive.google.com/file/d/1cd0Aa1G-0J5I5id2sBZ_pCrUagAPK8di/view?usp=sharing)
 
+With the use of the different recommendation scripts we have seen a steady improve in the recommendations going from a very low f1@k and map@k in the random recommendation to much better values in our most complex model:
+
+<p align="center">
+<img src="https://github.com/mmarcet/master_project_Kschool/blob/master/figures/summary_graph.png" width="500" align="center">
+</p>
+
 **Acknowledgments**: I would like to thank the managers of the archive of our own for allowing the download of the data used in this work
