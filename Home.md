@@ -21,7 +21,7 @@ Despite the size of the webpage and the large number of users it has, it does de
 This work is formed a by a collection of scripts, each of which performs a different flavour of recommendation. In the figure below I detail the four kinds of recommendations I have implemented. The first one includes a set of basic recommendations that are not personalized and can be useful for users that have just started using the archive. Then there are two recommenders based on similarity, one takes tags from the works and users this information to try and added which kind of works a user may be interested in and then recommends such items. The other similarity recommender searches for users that have enjoyed a similar set of items and recommends works that have been read by those users. Finally, a matrix factorization model provides the most accurate predictions found here. Based on the relationships between all users and all items it extracts a set of factors that represent general patterns found in the dataset. Thanks to this abstraction it is able to make recommendations to users not only based on things that other users may have liked but also on items that few people may have read just because the factors are similar. 
 
 <p align="center">
-<img src="https://github.com/mmarcet/master_project_Kschool/blob/master/figures/schemmatic.png" width="500" align="center">
+<img src="https://github.com/mmarcet/AO3_recommender_system/blob/master/figures/schemmatic.png" width="500" align="center">
 </p>
 
 All the recommenders included here have been tested with a set of users extracted from the archive. The universe of choice was Marvel as it is one of the most prolific universes. At the moment of writting this it contains 439,635 works. For 183,270 of those works I downloaded the metadata and the likes given by registered users. A total of 531,246 registered users had read at least one of the works included in this dataset. This dataset was finally not used in it entirety due to computing capacity, so the analyses detailed here are based on a set of 10,000 users and roughly 121,000 works. Still, the full dataset can be downloaded from [here](https://drive.google.com/file/d/1cd0Aa1G-0J5I5id2sBZ_pCrUagAPK8di/view?usp=sharing)
@@ -29,7 +29,7 @@ All the recommenders included here have been tested with a set of users extracte
 With the use of the different recommendation scripts we have seen a steady improve in the recommendations going from a very low f1@k and map@k in the random recommendation to much better values in our most complex model:
 
 <p align="center">
-<img src="https://github.com/mmarcet/master_project_Kschool/blob/master/figures/summary_graph.png" width="500" align="center">
+<img src="https://github.com/mmarcet/AO3_recommender_system/blob/master/figures/summary_graph.png" width="500" align="center">
 </p>
 
 **Acknowledgments**: I would like to thank the managers of the archive of our own for allowing the download of the data used in this work. Also thanks to the many contributors to [towards datascience](https://towardsdatascience.com/data-science/home) and [medium](https://medium.com/topic/data-science) for sharing their experiences. And lastly to Alberto for his advice during the development of this project.
